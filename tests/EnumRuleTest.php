@@ -14,6 +14,7 @@ final class EnumRuleTest extends TestCase
         return [
             "blank" => ["", ["a", "b", "c"]],
             "valid" => ["c", ["a", "b", "c"]],
+            "quote" => ["Domino's", ["Domino's"]],
         ];
     }
 
